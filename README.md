@@ -1,2 +1,2 @@
-A graphical editor, inspired by Paint.
-Project made in c++ language using SFML libraries.
+A graphical editor, inspired by Paint made for a University Project.
+Project made in C++ language using SFML libraries.
